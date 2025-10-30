@@ -1,0 +1,23 @@
+# .gitignore for .NET and Angular
+
+# --- .NET Core / Visual Studio ---
+[Bb]in/
+[Oo]bj/
+.vs/
+*.user
+*.suo
+# Exclude EF Migrations History file
+*.bak
+*.log
+
+# --- Node/Angular ---
+/node_modules
+/dist
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.env
+
+# --- OS Files ---
+.DS_Store
+Thumbs.db

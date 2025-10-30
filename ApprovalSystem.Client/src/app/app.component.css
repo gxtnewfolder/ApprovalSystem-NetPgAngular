@@ -1,0 +1,48 @@
+/* --- Global Header Styling --- */
+.app-header {
+  background-color: var(--mat-primary-default);
+  color: white;
+  padding: 16px 24px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.header-content {
+  display: flex;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.logo-icon {
+  font-size: 32px;
+  height: 32px;
+  width: 32px;
+  margin-right: 12px;
+  color: #333;
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: 1.5em;
+  font-weight: 500;
+  white-space: nowrap;
+  color: #333;
+}
+
+/* --- Main Content Area --- */
+.content-container {
+  padding: 0 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+@media (max-width: 600px) {
+    .app-header h1 {
+        font-size: 1.2em;
+    }
+    .content-container {
+        padding: 0 12px;
+    }
+}
